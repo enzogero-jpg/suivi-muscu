@@ -1,6 +1,6 @@
 {
- "code": 11,
- "nom": "1.10",
- "notes": "Calendrier plus compact, avec deux lignes de 5 ronds maximum par jour.",
- "sha256": "abc2076db7306a5113a98a0d624255d3d4ebe9e1da51853cc1eec49041452b62"
+ "code": 12,
+ "nom": "1.11",
+ "notes": "Calendrier : le nombre d'exercices faits n'est plus affiché sous la date.",
+ "sha256": "bd20aa391a4115def8a3ee33c69c233f8b0fea720937884bc0dda6f3a50ce506"
 }

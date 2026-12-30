@@ -1,6 +1,6 @@
 {
- "code": 15,
- "nom": "1.14",
- "notes": "Calendrier : une vue des 12 derniers mois, avec un onglet Statistiques réglable sur 3, 6, 9 ou 12 mois. Dans la vue d'un mois, les statistiques du mois s'affichent en bas, et la date sélectionnée sert de bouton pour modifier la journée.",
- "sha256": "4fa590a30dcd7ac88765ffcf15d28018b366984ed803f4cab891e64ecd72a4f5"
+ "code": 16,
+ "nom": "1.15",
+ "notes": "Muscles sollicités : une silhouette et un classement dans les statistiques du mois et de l'année, et le détail dans la fiche de chaque exercice, avec trois niveaux (principal, secondaire, tertiaire). Les muscles sont reconnus d'après le nom de l'exercice et tu peux les régler toi-même.",
+ "sha256": "1ef4839be7ec0cc40ad2186850a0b571c1ece32d9e8427672db1481b46fd06ab"
 }

@@ -1,6 +1,6 @@
 {
- "code": 14,
- "nom": "1.13",
- "notes": "Historique des mises à jour dans les paramètres.",
- "sha256": "33314a74ee5d3fe9a69ae3fd762da7da94c517393b602dacbeacf6ecf55bd503"
+ "code": 15,
+ "nom": "1.14",
+ "notes": "Calendrier : une vue des 12 derniers mois, avec un onglet Statistiques réglable sur 3, 6, 9 ou 12 mois. Dans la vue d'un mois, les statistiques du mois s'affichent en bas, et la date sélectionnée sert de bouton pour modifier la journée.",
+ "sha256": "4fa590a30dcd7ac88765ffcf15d28018b366984ed803f4cab891e64ecd72a4f5"
 }

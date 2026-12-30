@@ -1,6 +1,6 @@
 {
- "code": 3,
- "nom": "1.2",
- "notes": "Nouveau menu Paramètres, tout en bas de la liste : sauvegarde et mises à jour.",
- "sha256": "64fc8a007903b155ef3008fdc805774b548c500418cce5daeedfb083f981665d"
+ "code": 4,
+ "nom": "1.3",
+ "notes": "Ajouter un exercice ou une section directement depuis la grille.",
+ "sha256": "5e5329d9129247410467aedb1c22b55adfd04ca20782db2621d83477f9b402a8"
 }

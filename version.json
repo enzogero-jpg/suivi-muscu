@@ -1,6 +1,6 @@
 {
- "code": 5,
- "nom": "1.4",
- "notes": "Titres de section moins hauts, dans la liste et dans la grille.",
- "sha256": "ef553664cc27ebd5f81435a8e0809dbd3a519387c12981ca70170c9bba4545ee"
+ "code": 7,
+ "nom": "1.6",
+ "notes": "Mises à jour plus fiables, avec la raison affichée en cas d'échec.",
+ "sha256": "50e2d8adcfc549c72a3a3267a90885ffdf43f81d0011f5838e9d385ae8157720"
 }

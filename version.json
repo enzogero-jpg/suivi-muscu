@@ -1,6 +1,6 @@
 {
- "code": 7,
- "nom": "1.6",
- "notes": "Mises à jour plus fiables, avec la raison affichée en cas d'échec.",
- "sha256": "50e2d8adcfc549c72a3a3267a90885ffdf43f81d0011f5838e9d385ae8157720"
+ "code": 8,
+ "nom": "1.7",
+ "notes": "Nouvelle fenêtre de saisie, plus compacte et à la couleur de l'exercice.",
+ "sha256": "7788fdfd3b02cad7cd48930de77fbd7dd9a276f22d336bbc914ef7503001e266"
 }

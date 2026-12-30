@@ -1,6 +1,6 @@
 {
- "code": 16,
- "nom": "1.15",
- "notes": "Muscles sollicités : une silhouette et un classement dans les statistiques du mois et de l'année, et le détail dans la fiche de chaque exercice, avec trois niveaux (principal, secondaire, tertiaire). Les muscles sont reconnus d'après le nom de l'exercice et tu peux les régler toi-même.",
- "sha256": "1ef4839be7ec0cc40ad2186850a0b571c1ece32d9e8427672db1481b46fd06ab"
+ "code": 17,
+ "nom": "1.16",
+ "notes": "Calendriers d'un mois : nouveau fond avec une grille légère, et glisser à gauche ou à droite pour changer de mois. La fiche d'un exercice est plus compacte et plus épurée.",
+ "sha256": "2b77e64cd996045c32152f8153645b9b29b9a47efa8090e1a985655fdbd4c732"
 }

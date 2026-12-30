@@ -1,6 +1,6 @@
 {
- "code": 13,
- "nom": "1.12",
- "notes": "Noms des exercices un peu plus gras partout.",
- "sha256": "df4e4adfd8f949d3054d6aeeb4533852c1a598a8fe747925dbfaa29f1fe7e510"
+ "code": 14,
+ "nom": "1.13",
+ "notes": "Historique des mises à jour dans les paramètres.",
+ "sha256": "33314a74ee5d3fe9a69ae3fd762da7da94c517393b602dacbeacf6ecf55bd503"
 }

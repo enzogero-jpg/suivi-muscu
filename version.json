@@ -1,6 +1,6 @@
 {
- "code": 8,
- "nom": "1.7",
- "notes": "Nouvelle fenêtre de saisie, plus compacte et à la couleur de l'exercice.",
- "sha256": "7788fdfd3b02cad7cd48930de77fbd7dd9a276f22d336bbc914ef7503001e266"
+ "code": 9,
+ "nom": "1.8",
+ "notes": "Fenêtre de saisie plus petite : le bouton Valider reste visible avec le clavier.",
+ "sha256": "bfe7868ac38c22d26e1c89740b7a07608b982ce0fb4a08b4095fde720e00022e"
 }

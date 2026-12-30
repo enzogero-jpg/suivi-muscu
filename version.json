@@ -1,6 +1,6 @@
 {
- "code": 10,
- "nom": "1.9",
- "notes": "Fenêtre de saisie : en-tête plus simple, sans pointillés.",
- "sha256": "fc8f987ab74a3da91f8f0c7b624846ad7ec7b78181e5598f661f62e2f1b9e555"
+ "code": 11,
+ "nom": "1.10",
+ "notes": "Calendrier plus compact, avec deux lignes de 5 ronds maximum par jour.",
+ "sha256": "abc2076db7306a5113a98a0d624255d3d4ebe9e1da51853cc1eec49041452b62"
 }

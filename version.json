@@ -1,6 +1,6 @@
 {
- "code": 18,
- "nom": "1.17",
- "notes": "Validation d'un exercice : un mode Pro pour noter un poids et des répétitions différents à chaque série, un chronomètre qui reste affiché en bas à gauche tant qu'il est en cours, et un bouton Annuler. Toucher en dehors de la fenêtre la ferme. Le 1RM se base sur ta meilleure série.",
- "sha256": "9102bbbfa7601ae8bd390299040a99832771ddb04f0f93e37a6dc833598871b7"
+ "code": 19,
+ "nom": "1.18",
+ "notes": "Muscles sollicités : chaque muscle a maintenant une note sur 10, revue exercice par exercice, à la place des pourcentages. Tu peux la régler point par point dans la fiche de l'exercice.",
+ "sha256": "a9e9733efb6642dc751f3f19366258da9bcf8ca8bafc9e4fa848483cffdd4a29"
 }
